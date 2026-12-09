@@ -1,0 +1,333 @@
+     
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Character Profile</title>
+    </style>
+</head>
+
+<body>
+   
+<header class="navbar">
+
+    <h2 class="nav-box">
+
+    <nav>
+        <a href="proj.html">Home</a>
+        <a href="jay's personality.html">My World</a>
+        <a href="JAY'S GALL.html">Gallery</a>
+        
+    </nav>
+</header>
+ 
+
+    <div class="profile">
+
+        <h1>ALEXA SHINER </h1>
+
+        <img src="images/jay 2.png" alt="My character">
+
+        <div class="background-box">
+
+    <h3>Her Story</h3>
+
+    <p> Alexa is a college student with a big dream of being a singer. At a young age, </p>
+       <p> she enjoyed music. She wanted to pursue music but her parents were aganist it</p>
+      <p>They wanted another stable career. After countless agruing with her parents, </p>
+      <p>she is forced to do another career. she joins college and pursues an enginering</p>
+      <p> course. she stays in a single room that is messy with clothes all over. Notes on </p>
+      <p>the wall about her music and goals. the room is close to the street as it can </p>
+      <p> be seen through the window.music more than a hobby to her it's a dream.</p>
+      
+
+</div>
+    <div class="page-navigation">
+    <button class="back-button" onclick="navigate('back')">
+        Go Back
+    </button>
+
+    <button class="next-button" onclick="navigate('next')">
+        Next Page 
+</div>
+
+<script>
+
+function navigate(page) {
+
+    if (page === "back") {
+        window.location.href = "proj.html";
+    } else if (page === "next") {
+        window.location.href = "jay's personality.html";
+    }
+
+}
+        
+</script>
+    </div>
+    <div class = "full-character">
+        <img src="full pic-Photoroom.png" alt="full-character">
+       
+    
+    </div>
+
+<div class="right-info">
+
+    <div class="info-box">
+        <h2>Personality</h2>
+        <p>Curious,ambitous and adventorus girl.</p>
+    </div>
+    <div class="info-box">
+        <h2>Age,Height,Hobby</h2>
+        <p>20yrs, 5'6ft and plays guitar.</p>
+    </div>
+    <div class="info-box">
+        <h2>Abilities</h2>
+        <p>Artistic, imaginative and quick-thinking.</p>
+    </div>
+
+    <div class="info-box">
+        <h2>Daily Quote</h2>
+        <p>"Never give up!" keep on dreaming.</p>
+        
+    </div>
+
+
+</div>
+    <style>
+        body {
+            background: linear-gradient(135deg, #a7f2f2, #f9fcff, #b3f2f8);
+            font-family: Georgia, serif;
+            text-align: left;
+            margin: 40;
+            padding: 2%;
+            
+        }
+
+        .profile { 
+            margin: auto;
+            padding: 30px;
+            font-size:small 
+             
+        }
+
+        .profile img {
+            width: 300px;
+            height: 290px;
+            border-radius: 20px;
+            cursor: pointer;
+            position:absolute;
+            left: 30px;
+            top:90px
+            
+            
+            
+        }
+      .profile img:hover {
+         transform: scale(1.0) rotate(3deg);
+         filter: drop-shadow(0 0 15px #43265c)
+        
+
+      }
+        h1 {
+            color: #010808;
+            font-size: large
+        }
+    
+
+        p {
+            font-size: 17px;
+            color: #000000;
+            
+        }
+.profile h1 {
+    position: relative;
+    left:-30px ;
+    top: -100px;
+
+}
+.profile h3 {
+    position: relative;
+    left: 200px;
+    top: -10px;
+}
+.background-box {
+    width: 80%;
+    max-width: 650px;
+    max-height: 300px;
+    padding: 25px;
+    margin: 30px auto;
+    background: rgba(204, 219, 222, 0.35);
+    border: 2px solid rgba(255, 255, 255, 0.6);
+    border-radius: 20px;
+    box-sizing: border-box;
+    position:absolute;
+    left: 30px;
+    top:350px
+}
+
+.background-box h2 {
+    text-align: center;
+    color: #65458A;
+    font-size: 25px;
+    letter-spacing: 3px;
+}
+
+.background-box p {
+    color: #493B60;
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+       
+   
+.full-character {
+    position: absolute;
+    right: 60%;
+    width: 250px;
+    transform: translateY(-50%);
+    text-align: center;
+    top:400px;
+}
+
+.full-character img {
+    width: 800px;
+    height: 800px;
+    object-fit: contain;
+    transition: 0.2s;
+}
+
+.full-character img:hover {
+    transform: scale(1.1);
+    filter: drop-shadow(0 0 20px #2d2035);
+}
+
+
+.right-info {
+    position: absolute;
+    top: 140px;
+    right: 170PX;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    
+}
+
+.info-box {
+    background: rgba(214, 239, 245, 0.8);
+    border: 1px solid #4898e8;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 4px 12px rgba(100, 70, 140, 0.12);
+    width: 250px;
+    height: 100px;
+    cursor: pointer;
+}
+
+.info-box h2 {
+    color: #2b2035;
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-style: initial;
+}
+
+.info-box p {
+    
+    font-size: 15px;
+    line-height: 1.6;
+
+}
+.info-box:hover{
+    background-color: #c2e4f3;
+    transform: translateY(-6px);
+    box-shadow: #000000;   
+}
+
+.info-box {
+    transform-style: preserve-3d;
+    transition: transform 0.35s ease,
+                box-shadow 0.15s ease;
+}
+
+.info-box:hover {
+    transform: perspective(800px) rotateY(-30deg) rotateX(3deg) translateY(10px);
+
+}
+
+.nav-box {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.nav-box a {
+    text-decoration: none;
+    color: #000000;
+    background: rgb(226, 243, 248);
+    padding: 12px 20px;
+    border: 1px solid #5d5368;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.3s;
+    font-size: small;
+    
+}
+
+.nav-box a:hover {
+    background: #151416;
+    color: white;
+    transform: translateY(-3px);
+}   
+
+.next-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    left: 1390px;
+    background: #212323;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    width: 120px;
+    height: 40px;
+    
+}
+
+.next-button:hover {
+    background: #1f0d30;
+    transform: translateX(5px);
+
+}
+ .back-button {
+    position: absolute;
+    bottom: 25px;
+    left: 30px;
+    background-color: #212323;
+    padding: 12px 25px;
+    border-radius: 20px; 
+     font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease;
+    width: 110px;
+    height: 40px;
+    color: white;
+ }
+    
+ .back-button:hover {
+    background: #1f0d30;
+    transform: translateX(-5px);
+   </style>
+
+
+</body>
+</html>
+   
+  
+
+        
